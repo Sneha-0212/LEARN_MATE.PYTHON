@@ -1,0 +1,12 @@
+Introduction to Data Structures and Algorithms
+
+Data structures are specialized formats for organizing, processing, retrieving and storing data in computer systems.
+An algorithm is a step-by-step set of instructions designed to perform a specific task or solve a particular computational problem.
+Arrays store elements of the same data type in contiguous memory locations.
+Linked lists store elements in nodes where each node contains a data field and a reference link to the next node.
+Stacks follow the Last-In First-Out principle where insertion and deletion occur at the top.
+Queues follow the First-In First-Out principle where elements are inserted at the rear and removed from the front.
+Trees are hierarchical non-linear data structures consisting of nodes connected by edges.
+Binary search trees maintain sorted order to achieve logarithmic time complexity for search operations.
+Graphs consist of a finite set of vertices and edges connecting pairs of vertices.
+Algorithms are evaluated based on their time complexity and space complexity using Big O notation.
